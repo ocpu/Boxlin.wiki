@@ -1,0 +1,2 @@
+- 1.1.0 - `"io.opencubes.boxlin:Boxlin:1.1.0"`
+  - Added utilities 
