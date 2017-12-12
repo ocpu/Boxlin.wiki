@@ -1,3 +1,5 @@
+Boxlin comes with some utilities as documented below.
+
 ## Table of contents
 - [NBT](#nbt)
 - [logger](#logger)
