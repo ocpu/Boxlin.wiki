@@ -51,6 +51,16 @@ The logger property gets a logger with your modid.
 
 [Back to top](#table-of-contents)
 
+## String.localize
+
+Uses the string to call I18n to fomat the string to the localized version.
+
+```kotlin
+val dirtName = "tile.${Blocks.DIRT.unlocalizedName}".localize()
+```
+
+[Back to top](#table-of-contents)
+
 ## setName
 
 This is a extension method on Item and Block.
