@@ -4,8 +4,11 @@ Boxlin comes with some utilities as documented below.
 - [NBT](#nbt)
 - [logger](#logger)
 - [setName](#setname)
+- [Variants](#variants)
+- [String.localize](#stringlocalize)
 - [getGuiConfig](#getguiconfig)
 - [ConfigurationHandler](#configurationhandler)
+- [World](#world)
 
 ## NBT
 
@@ -47,7 +50,7 @@ fun tags(tag: NBTTagCompound) {
 
 ## logger
 
-The logger property gets a logger with your modid.
+The logger property gets a logger with your mod name.
 
 [Back to top](#table-of-contents)
 
@@ -74,6 +77,14 @@ val block = Block().setName("some_item")
 
 [Back to top](#table-of-contents)
 
+## Variants
+
+Get all item variants of a item
+```kotlin
+itemWithVariants.variants.forEach { /* ... */ }
+```
+
+[Back to top](#table-of-contents)
 
 ## getGuiConfig
 
@@ -123,5 +134,11 @@ fun preInit(e: FMLPreInitializationEvent) {
         logger.info("Greetings")
 }
 ```
+
+[Back to top](#table-of-contents)
+
+## World
+
+Boxlin adds two more descriptive properties `isServer` and `isClient`. They are basically `!world.isRemote` and `world.isRemote`.
 
 [Back to top](#table-of-contents)
