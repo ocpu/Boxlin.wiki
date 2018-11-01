@@ -13,3 +13,8 @@
   - [ProxyInjector](Utils#proxyinjector)
   - [Capabilities](Utils#capabilities)
 - [[Versions|]]
+  - [1.4.0](Versions#140)
+  - [1.3.0](Versions#130)
+  - [1.2.2](Versions#122)
+  - [1.2.0](Versions#120)
+  - [1.1.0](Versions#110)
