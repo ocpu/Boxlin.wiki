@@ -10,5 +10,6 @@
   - [getGuiConfig](Utils#getguiconfig)
   - [ConfigurationHandler](Utils#configurationhandler)
   - [World](Utils#world)
-  - ~~[ProxyInjector](Utils#proxyinjector)~~
+  - [ProxyInjector](Utils#proxyinjector)
+  - [Capabilities](Utils#capabilities)
 - [[Versions|]]
