@@ -1,3 +1,10 @@
+### 1.4.0
+Added:
+- Added kotlinx corutines
+
+Changed:
+- Kotlin version is now 1.3.0
+
 ### 1.3.0
 Changed:
 - `getGuiConfig -> getGuiConfigScreen`
