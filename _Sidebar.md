@@ -7,7 +7,7 @@
   - [setName](Utils#setname)
   - [Variants](Utils#variants)
   - [String.localize](Utils#stringlocalize)
-  - [getGuiConfig](Utils#getguiconfig)
+  - [getGuiConfigScreen](Utils#getguiconfigscreen)
   - [ConfigurationHandler](Utils#configurationhandler)
   - [World](Utils#world)
   - [ProxyInjector](Utils#proxyinjector)
