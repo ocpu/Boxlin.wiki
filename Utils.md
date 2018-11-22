@@ -29,6 +29,7 @@ fun tags(tag: NBTTagCompound) {
     x = tag["x"]
     val hello = tag.get<String>("hello")
     val hello: String = tag.get("hello")
+    val hello: String = tag["hello"]
 
     // If the type is not obvious you have to specify it.
 
