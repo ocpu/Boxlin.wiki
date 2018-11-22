@@ -27,9 +27,9 @@ fun tags(tag: NBTTagCompound) {
 
     // Get
     x = tag["x"]
-    val hello = tag.get<String>("hello")
-    val hello: String = tag.get("hello")
-    val hello: String = tag["hello"]
+    val hello1 = tag.get<String>("hello")
+    val hello2: String = tag.get("hello")
+    val hello3: String = tag["hello"]
 
     // If the type is not obvious you have to specify it.
 
