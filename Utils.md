@@ -73,6 +73,9 @@ This is a extension method on Item and Block.
 What it does is set the registry name and unlocalized name to the name you pass in.
 The second parameter is your modid. It gets it from the current container ie. your modid during initialization. If you want to be certain it gets your modid you can pass it here.
 
+### Warning
+This function is not compatible with the stable_39 mappings as `unlocalizedname` is now called `translationKey`.
+
 ```kotlin
 val item = Item().setName("some_item")
 val block = Block().setName("some_block")
