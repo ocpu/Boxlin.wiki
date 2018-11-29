@@ -144,15 +144,6 @@ fun preInit(e: FMLPreInitializationEvent) {
 
 Boxlin adds two more descriptive properties `isServer` and `isClient`. They are basically `!world.isRemote` and `world.isRemote`.
 
-### Added in 1.3.1
-You can now run a these as functions (they are inlined). They are extensions on the World class and are used as such.
-```kotlin
-world.runSided(Side.CLIENT) { /* code */ }
-world.runSided(Side.SERVER) { /* code */ }
-world.runClientSide { /* code */ }
-world.runServerSide { /* code */ }
-```
-
 [Back to top](#table-of-contents)
 
 ## ProxyInjector
