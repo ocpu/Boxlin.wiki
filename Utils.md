@@ -59,7 +59,7 @@ The logger property gets a logger with your mod name.
 
 ## String.localize
 
-Uses the string to call I18n to fomat the string to the localized version.
+Uses the string to call I18n to format the string to the localized version.
 
 ```kotlin
 val dirtName = "tile.${Blocks.DIRT.unlocalizedName}".localize()
@@ -69,7 +69,7 @@ val dirtName = "tile.${Blocks.DIRT.unlocalizedName}".localize()
 
 ## setName
 
-This is a extension method on Item and Block.
+This is an extension method on Item and Block.
 What it does is set the registry name and unlocalized name to the name you pass in.
 The second parameter is your modid. It gets it from the current container ie. your modid during initialization. If you want to be certain it gets your modid you can pass it here.
 
@@ -116,7 +116,7 @@ class GuiFactoryBoxlin : IModGuiFactory {
 
 ## ConfigurationHandler
 
-ConfigurationHandler makes you write your configuration and not the logic behind it. It requires a modid and and the configuration file. The file is 9/10 times going to be the `suggestedConfigurationFile` from the pre initialization event.
+ConfigurationHandler makes you write your configuration and not the logic behind it. It requires a modid and the configuration file. The file is 9/10 times going to be the `suggestedConfigurationFile` from the pre initialization event.
 
 The third argument is a function where you set the configuration properties.
 
@@ -166,7 +166,7 @@ val proxy by useProxy(ClientProxy::class, ServerProxy::class)
 [Back to top](#table-of-contents)
 
 ## Capabilities
-I have included a helper function for getting capabilities. The function is an extension on the objects that has capabilities and returns a Optional with a supplier when called gets the capability.
+I have included a helper function for getting capabilities. The function is an extension on the objects that have capabilities and returns an Optional with a supplier when called gets the capability.
 
 ```kotlin
 val stack: ItemStack
