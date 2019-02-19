@@ -18,3 +18,5 @@
   - [1.2.2](Versions#122)
   - [1.2.0](Versions#120)
   - [1.1.0](Versions#110)
+- [[v2.0 migrations and changes|]]
+  - [1.4.0](Versions#140)
