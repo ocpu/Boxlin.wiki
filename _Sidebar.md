@@ -19,6 +19,6 @@
   - [1.2.0](Versions#120)
   - [1.1.0](Versions#110)
 - [[v2.0 migrations and changes|]]
-  - [Added Functions](v2.0 migrations and changes#added-functions)
-  - [Removed Functions](v2.0 migrations and changes#removed-functions)
-  - [The Configuration System](v2.0 migrations and changes#the-configuration-system)
+  - [Added Functions](v2.0-migrations-and-changes#added-functions)
+  - [Removed Functions](v2.0-migrations-and-changes#removed-functions)
+  - [The Configuration System](v2.0-migrations-and-changes#the-configuration-system)
