@@ -1,6 +1,6 @@
 ## Content
 
-- [[Home|]]
+[[Home|]]
 
 ### V1
 
