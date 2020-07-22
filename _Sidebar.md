@@ -6,8 +6,8 @@
 
 - [Intro](v3-Intro)
 - [Getting Started](v3-getting-started)
-- [Specifying the Mod Entry][v3-entry]
-- [All the Features][v3-features]
+- [Specifying the Mod Entry](v3-entry)
+- [All the Features](v3-features)
 
 ### V1
 
