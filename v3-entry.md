@@ -42,6 +42,29 @@ fun exampleMod() {
 }
 ```
 
+### Shorthands
+There are various shorthands which make the example explicit. Like stripping away the string that defines the mod id in the annotation and getting the mod context as a parameter. (From the [Getting Started][getting-started-page] example)
+
+```kotlin
+// Removed annotation string with id, but have to
+// name the function as the mod id.
+@FunctionalMod
+// Set the receiver type to be the mod context so
+// we can use it without the with function
+fun BoxlinContext.example() {
+  addListener<RegistryEvent.Register<Item>>() {
+    println("REGISTER ITEMS WITH EVENT")
+  }
+  // Removed the listener = and replaced as only
+  // the function
+  addListener(::registerBlocks)
+}
+
+fun registerBlocks(event: RegistryEvent.Register<Block>) {
+  println("REGISTER BLOCKS WITH EVENT")
+}
+```
+
 ## Next up
 
 1. [Getting Started][getting-started-page]
