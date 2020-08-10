@@ -49,3 +49,4 @@ fun exampleMod() {
 
 [features-page]: v3-features
 [getting-started-page]: v3-getting-started
+[kt-o]: https://kotlinlang.org/docs/reference/object-declarations.html
